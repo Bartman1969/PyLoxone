@@ -31,6 +31,12 @@ homeassistant:
 
 logger:
   default: error
+  
+recorder:
+  exclude:
+    event_types:
+      - loxone_event
+
   logs:
     homeassistant: error
     homeassistant.core: error
